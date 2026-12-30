@@ -1,0 +1,22 @@
+# Real resumes, jobs and labels: never commit
+data/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+
+# Secrets and macOS
+.env
+.DS_Store
+
+# Model files and trained adapters
+models/
+adapters/
+*.safetensors
+*.gguf
+
+# Editor local-history snapshots
+.history/
